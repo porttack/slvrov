@@ -48,12 +48,13 @@ points here.
   copy is the record. `RovApi.gs` holds a token in the Sheet's own script
   properties, never in the repo.
 
-## `sim/` is being retired
+## The simulator moved
 
-`sim/` is a published copy of the simulator (`nodes/rov_sim/web` in ros2lab,
-marker file `sim/.published-from-ros2lab`). Do not edit it here: changes are
-overwritten by `tools/publish_web.sh` in that repo. It goes away when
-rovsim.porttack.com is live, with a redirect page for old `/sim/` links.
+The simulator was copied into `sim/` here. It now lives in its own repo and site,
+`porttack/rovsim` (rovsim.porttack.com). `sim/` holds four small pages (`index.html`,
+`help.html`, `slides.html`, `handout.html`) that forward old links to
+rovsim.porttack.com/app/, keeping the `?` options and `#`. Students were given
+addresses like `/sim/?mission=ranger2027beta&...`, so do not delete them.
 
 ## Local
 
