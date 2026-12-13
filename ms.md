@@ -31,7 +31,7 @@ permalink: /ms/
     a { color: inherit; text-decoration: none; }
     a[href^="http"][href*="slvusd.org"]::after { content: " (" attr(href) ")"; font-size: 7.5pt; word-break: break-all; }
     a[href$="materovcompetition.org/scout"]::after { content: " (materovcompetition.org/scout)"; font-size: 7.5pt; }
-    a[href^="/year"]::after { content: " (rov.porttack.com/year)"; font-size: 7.5pt; }
+    a[href^="/year"]::after { content: " (slvrov.porttack.com/year)"; font-size: 7.5pt; }
     .flyer-banner { font-size: 14pt !important; padding: 0.3em 0.6em !important; margin: 0 0 0.5em !important; }
     .flyer-box { padding: 0.4em 0.8em !important; margin: 0.4em 0 !important; font-size: 9.5pt; }
     h2, .flyer-box, table { break-inside: avoid; }
@@ -136,7 +136,7 @@ document.addEventListener('DOMContentLoaded', () => {
 </script>
 
 <p class="print-only" style="border-top:1px solid #999; padding-top:0.4em; font-size:9pt;">
-SLV Middle School ROV &middot; rov.porttack.com/ms &middot; ebrown@slvusd.org
+SLV Middle School ROV &middot; slvrov.porttack.com/ms &middot; ebrown@slvusd.org
 </p>
 
 </div>

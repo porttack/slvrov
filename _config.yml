@@ -3,7 +3,7 @@ email: ebrown@slvusd.org
 description: >-
   San Lorenzo Valley ROV – events, calendar, and newsletter.
 baseurl: ""
-url: "https://rov.porttack.com"
+url: "https://slvrov.porttack.com"
 
 theme: minima
 minima:

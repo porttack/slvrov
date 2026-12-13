@@ -17,10 +17,10 @@ holds ROV material common to every competition. The simulator has its own repo
 (`slvusd/ros2lab`, becoming `rovsim`). Keep this repo to things that are the
 SLV program's own: schedule, team pages, who we are.
 
-Until the cutover is done, the address in `_config.yml`, `CNAME`, `README.md`
-and `ms.md` is still `rov.porttack.com`. Change them together with the DNS and
-`CNAME` swap, not before: a pushed `url:` that does not resolve breaks the
-feed and canonical links.
+The address is slvrov.porttack.com (`CNAME`, `_config.yml` `url:`, README and
+`ms.md`). `url:` matters: the home page redirect and the feed build absolute
+links from it, so a stale `url:` sends visitors to a domain that no longer
+points here.
 
 ## Rules for this site
 

@@ -1,10 +1,10 @@
 # SLV ROV Website
 
-Website for **SLV ROV**, taught by Eric Brown at San Lorenzo Valley schools. Hosted on GitHub Pages at [rov.porttack.com](https://rov.porttack.com).
+Website for **SLV ROV**, taught by Eric Brown at San Lorenzo Valley schools. Hosted on GitHub Pages at [slvrov.porttack.com](https://slvrov.porttack.com).
 
 | Resource | Link |
 |---|---|
-| Live site | [rov.porttack.com](https://rov.porttack.com) |
+| Live site | [slvrov.porttack.com](https://slvrov.porttack.com) |
 | Event spreadsheet | [Google Sheet](https://docs.google.com/spreadsheets/d/1SLUNLWSTkfGSynF8cHlQ_-DTQtXsS1t6KsRQ4U6am7k/edit?usp=sharing) (read-only) |
 | Google Calendar | [ROV Calendar](https://calendar.google.com/calendar/u/0/embed?src=c_148f1519506e3d16ae70587c9b7790fc5aa331e2cfd689a0e73fe707a72e0ecb@group.calendar.google.com&ctz=America/Los_Angeles) |
 
@@ -185,7 +185,7 @@ The calendar, newsletter, and year pages fetch live data from the published Goog
 |---|---|
 | Static site | Jekyll via `github-pages ~> 232` gem |
 | Theme | Minima 2.5.1 (classic skin) |
-| Hosting | GitHub Pages at [rov.porttack.com](https://rov.porttack.com) |
+| Hosting | GitHub Pages at [slvrov.porttack.com](https://slvrov.porttack.com) |
 | Dynamic data | Google Sheets published CSV (no auth required) |
 | Calendar widget | FullCalendar 6.x (jsDelivr CDN) |
 | Sheet automation | Google Apps Script (paste from `appscript/RovSync.gs`) |
