@@ -65,6 +65,14 @@ The simulator was copied into `sim/` here. It now lives in its own repo and site
 rovsim.porttack.com/app/, keeping the `?` options and `#`. Students were given
 addresses like `/sim/?mission=ranger2027beta&...`, so do not delete them.
 
+## Privacy
+
+`privacy.md` (`/privacy/`, linked in the footer) says what this site loads and stores: FullCalendar from cdn.jsdelivr.net on
+the Calendar page, two display choices saved in localStorage by the Year page (`rov-year-hidden`, `rov-year-rows`), no
+cookies, forms or analytics. **Change that page first** before turning `USE_SHEET` on in `assets/js/rov-common.js` (that
+makes the browser fetch a Google Sheet), or adding a form, analytics, a video embed or a new outside host. Written from an
+audit on 2026-12-13; the FERPA and children's wording is a legal claim copied from learn, and the author owns it.
+
 ## Local
 
 ```
