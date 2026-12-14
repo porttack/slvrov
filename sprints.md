@@ -10,7 +10,7 @@ DRAFT NOTES, delete before publishing
 -->
 Twelve sprints, three weeks each. Print this. Put it in your folder.
 
-See also: [Daily Rhythm](https://rov.porttack.com/rovrobotics/daily-rhythm/) · [Sprint Rhythm](https://rov.porttack.com/rovrobotics/sprint-rhythm/) · [Why This Class Runs This Way](https://rov.porttack.com/rovrobotics/why-this-class-runs-this-way/)
+See also: [Daily Rhythm](/studio/daily-rhythm/) · [Sprint Rhythm](/studio/sprint-rhythm/) · [Why This Class Runs This Way](/studio/why-this-class-runs-this-way/)
 
 ## All Twelve Sprints
 

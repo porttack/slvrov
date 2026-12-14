@@ -48,6 +48,15 @@ points here.
   copy is the record. `RovApi.gs` holds a token in the Sheet's own script
   properties, never in the repo.
 
+## How the class runs (`studio/`, `sprints.md`)
+
+Pages about how the SLV class runs came from the old ROV Robotics pathway on 2026-12-13: `/studio/` (the class and the
+team, how the studio works, why the class runs this way, daily and sprint rhythm, per-sprint deliverables, the status
+report, the signoff sheet, independent contractors) and `/sprints/` (the sprint calendar). The lesson cards and the
+general pages stay on rov.porttack.com. The dates and grading details are the author's and have not been checked
+since the schedule changed; do not "fix" them. The Google Docs links are in `_data/links.yml`. The pages have no
+licence footer here (on learn they said original material, CC BY-NC-SA 4.0): the author has not decided.
+
 ## The simulator moved
 
 The simulator was copied into `sim/` here. It now lives in its own repo and site,
